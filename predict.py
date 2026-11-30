@@ -24,7 +24,6 @@ def nivel(prob, media):
 
 
 def prever(pacote, cia, origem, destino, data, hora):
-    """data: 'AAAA-MM-DD'; hora: 'HH:MM' (partida programada, horário local)."""
     cia, origem, destino = (s.strip().upper() for s in (cia, origem, destino))
     try:
         dia = datetime.strptime(data, "%Y-%m-%d")

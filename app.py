@@ -1,4 +1,3 @@
-"""Interface web da demonstração:  streamlit run app.py"""
 from datetime import date, time
 
 import pandas as pd
