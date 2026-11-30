@@ -2,7 +2,7 @@
 
 Projeto de Aprendizagem de Máquina com voos domésticos dos EUA.
 
-**Integrantes:** _preencher_
+**Integrantes:** Bruno Miranda Tessilla, Endric Mateus Frühauf, Nicolas Stringari, Paulo Henrique Vidal
 
 ## Objetivo
 Estimar, **no momento da compra da passagem**, duas probabilidades para um voo:
