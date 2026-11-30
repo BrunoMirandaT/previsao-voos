@@ -1,0 +1,8 @@
+# Python 3.11 ou superior
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.1
+joblib>=1.4
+matplotlib>=3.8
+jupyter
+streamlit>=1.40
